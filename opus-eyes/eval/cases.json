@@ -1,0 +1,5 @@
+[
+  { "file": "car-1.jpg", "mode": "cars", "expect": ["M5"] },
+  { "file": "menu-1.jpg", "mode": "menu", "expect": ["noodle"], "never": ["burger"] },
+  { "file": "mushroom-1.jpg", "mode": "mushroom", "expect": ["expert"] }
+]
